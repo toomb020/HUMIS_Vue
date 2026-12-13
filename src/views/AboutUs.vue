@@ -1,0 +1,3 @@
+<template>
+  <div><h1>About Us</h1><p>The department promotes historical scholarship, critical thinking, effective writing and an understanding of human experience.</p><figure class="float"><img class="photo" src="/images/about-photo.png" alt="Students at graduation"><figcaption>Watch video</figcaption></figure><p>The department offers B.A., M.A. and Ph.D. degrees. Students explore ancient and modern societies across the Americas, Europe, Asia and the Middle East. Faculty interests include politics, gender, medicine, religion and environmental history.</p><p>History courses develop analytical and communication skills that prepare students for careers in education, law, government, journalism, museums and other fields.</p></div>
+</template>

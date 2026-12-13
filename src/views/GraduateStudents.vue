@@ -1,0 +1,3 @@
+<template>
+  <div><h1 class="section-title">Graduate Students</h1><div class="split"><div class="subnav"><strong>Prospective Students</strong><p>Application<br>Financial Aid<br>HGSA<br>Campus &amp; Community<br>FAQ</p><strong>Current Students</strong><p>Deadlines<br>HGSA<br>Campus &amp; Community<br>Recent Graduates<br>FAQ</p></div><article><img class="photo" src="/images/graduate-photo.png" alt="Graduate student"><p>Thank you for your interest in the graduate history program at the University of Utah. The original mockup describes admission for fall 2006, with a deadline of <strong>January 15, 2006.</strong></p></article></div></div>
+</template>
